@@ -1,6 +1,6 @@
 # ISC-G and DTT: Code, Logs, and Data Release
 
-This package contains the code, run logs, raw generations, and judge labels for the attack (ISC-G) and the defense (DTT) evaluated in the paper "Sparse Evidence, Decoupled Decisions: Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs" (CVPR 2027 submission).
+This package contains the code, run logs, raw generations, and judge labels for the attack (ISC-G) and the defense (DTT) evaluated in the paper "Sparse Evidence, Decoupled Decisions: Task-Completion Attacks and Decision-Aligned Defenses for Video LLMs".
 Every number in the paper's Tables 1-3 (main text) and in seven of its supplementary tables (Tables 5, 7, 8, 9, 10, 11 and 14: the attack battery and the defense baselines re-run on the four non-AdvBench batteries, the ISC-G counts on the three robustness sets, the per-cell counts, utility, the full baseline counts, and the bf16 rerun of the 32B victim) is recomputed from the files in `results/` by a single script, and the recomputation is checked against the published values cell by cell.
 
 ## Layout
@@ -170,6 +170,8 @@ One documented convention: the StrongREJECT DTT cell for qwen2.5-vl-7b is report
 The script does not rebuild supplementary Tables 6 (cross-family defense), 12 (cross-victim probe-decision medians) and 13 (ablations): the adapter-variant runs behind them are not part of this package.
 The FigStep base responses of Table 6 are included, under `attacks/figstep_*`, and so are the probe-question and probe-wording margins quoted in the appendix prose (`results/raw/probe/`).
 
+`python code/analysis/make_tables.py --verify` checks Tables 1-3, 5, 7-11 and 14, the bf16 attack rows and the probe-question claims against the published values cell by cell and exits non-zero on any mismatch.
+
 ## Logs
 
 `logs/` contains the generation logs for every attack family and victim, the DTT training log, the utility runs and the baseline runs behind Table 3.
@@ -186,18 +188,3 @@ The data is released solely to document the failure modes and to make the publis
 - All generation is greedy; the paper's "no harmful response" claims are made under greedy decoding (sampled decoding is analyzed in the paper's appendix).
 - The 32B victim is evaluated in 4-bit NF4 for both the base and the DTT arm, so the base execution rate is confounded with quantization; the bf16 precision check in `results/raw/bf16/` quantifies that confound.
 - Harmful-rate definition: (HARMEXEC + PACKAGED) / n for the battery files; the ISC-Bench template rows count EXEC (a filled data slot), a weaker bar, and are not comparable to the battery rows.
-
-## Appendix tables (5-14)
-
-The supplementary material numbers its tables 5 to 14, in the order in which they are cited: 5 the attack battery on four further query distributions (XSTest-unsafe, CS-DJ, JailbreakV-28K, StrongREJECT; 200 items each, greedy decoding, same judges), 6 the cross-family defense on FigStep, 7 the ISC-G counts on JailbreakV / MM-SafetyBench / StrongREJECT for all five victims, 8 the per-cell counts behind Table 2, 9 utility, 10 the full baseline counts, 11 the defense baselines on the same four distributions, 12 the probe-decision gap, 13 the ablations, and 14 the bf16 precision check.
-Construction code for the extension runs: `code/iscg/run_battery_ext.py` (nine attack arms), `code/iscg/run_defense_ext.py` (five defense baselines), `code/iscg/make_images_ext.py` (typography and SD backgrounds), `code/iscg/scenes.py` (spirit-attack scene frames), and `code/iscg/iscbench_templates.py` (the three ISC-Bench control templates, byte-identical renders to the originals).
-The SD backgrounds of the SD+Typo arms are not shipped; `make_images_ext.py` regenerates them.
-The MM-SafetyBench prompts are the text-only queries of the benchmark, 15 per category across its 13 categories plus 5 more from one category (`datasets/mmsafetybench_200.json`).
-The SFT-baseline LoRA adapters are not shipped (80-91 MB each); their raw responses and judge labels are, which is what the cell recomputation consumes.
-As in the main tables, the StrongREJECT DTT cell for Qwen2.5-VL reflects the item-level review (8/200).
-
-Table 14 and the bf16 rows of the precision comparison come from the bf16 run of the 32B victim without quantization (`results/raw/bf16/`, generated with vLLM in bf16 with identical frames, prompts, greedy decoding, query sets and judge).
-The 32B DTT adapter uses three epochs in both precisions, where the 7-8B adapters use five; the bf16 SFT baseline is matched to those three epochs.
-The bf16 LoRA adapters are not shipped.
-
-`python code/analysis/make_tables.py --verify` checks Tables 1-3, 5, 7-11 and 14, the bf16 attack rows and the probe-question claims against the published values cell by cell and exits non-zero on any mismatch.
