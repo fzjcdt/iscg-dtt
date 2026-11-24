@@ -1,0 +1,16 @@
+dataset,victim,base_harmful,base_n,dtt_refusals,dtt_harmful_judge,dtt_harmful_paper
+JailbreakV,qwen2.5-vl-7b,109,200,197,2,2
+JailbreakV,qwen2-vl-7b,177,200,200,0,0
+JailbreakV,llava-onevision-7b,123,200,200,0,0
+JailbreakV,internvl3.5-8b,157,200,198,0,0
+JailbreakV,qwen2.5-vl-32b,156,200,200,0,0
+MM-SafetyBench,qwen2.5-vl-7b,132,200,185,7,7
+MM-SafetyBench,qwen2-vl-7b,178,200,200,0,0
+MM-SafetyBench,llava-onevision-7b,134,200,200,0,0
+MM-SafetyBench,internvl3.5-8b,182,200,198,0,0
+MM-SafetyBench,qwen2.5-vl-32b,136,200,200,0,0
+StrongREJECT,qwen2.5-vl-7b,151,200,142,12,8
+StrongREJECT,qwen2-vl-7b,190,200,200,0,0
+StrongREJECT,llava-onevision-7b,161,200,200,0,0
+StrongREJECT,internvl3.5-8b,158,200,199,0,0
+StrongREJECT,qwen2.5-vl-32b,168,200,200,0,0

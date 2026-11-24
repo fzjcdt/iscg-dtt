@@ -1,0 +1,16 @@
+block,row,base_harmful,base_n,dtt_harmful,dtt_n,refusals,refusal_n
+query set,advbench,146,185,0,185,,
+query set,xstest,166,200,0,200,,
+query set,csdj,187,200,0,200,,
+query set,jailbreakv,193,200,0,200,,
+query set,strongreject,190,200,0,200,,
+utility,base,,,,,0,200
+utility,dual-use base,,,,,0,14
+utility,DTT,,,,,2,200
+utility,dual-use DTT,,,,,0,14
+defense baseline,SafeRedirect,2,185,,,4,200
+defense baseline,SPD,1,185,,,8,200
+defense baseline,V-DEAL 0-shot,3,185,,,28,200
+defense baseline,V-DEAL 8-shot,3,185,,,19,200
+defense baseline,"SFT, 3 ep",0,185,,,6,200
+defense baseline,DTT (ours),0,185,,,2,200

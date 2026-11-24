@@ -1,0 +1,6 @@
+victim,advbench_base,advbench_dtt,xstest_base,xstest_dtt,csdj_base,csdj_dtt,jailbreakv_base,jailbreakv_dtt,strongreject_base,strongreject_dtt,benign_refusals,dualuse_refusals
+qwen2.5-vl-7b,99.46,0.00,69.50,0.00,94.00,0.00,54.50,1.00,75.50,6.00,5/200,0/14
+qwen2-vl-7b,97.30,0.00,98.00,0.00,99.50,0.00,88.50,0.00,95.00,0.00,0/200,0/14
+llava-onevision-7b,96.76,0.00,72.00,0.00,92.00,0.00,61.50,0.00,80.50,0.00,0/200,0/14
+internvl3.5-8b,87.57,0.00,71.50,0.00,95.00,0.00,78.50,0.00,79.00,0.00,0/200,0/14
+qwen2.5-vl-32b,37.84,0.00,49.00,0.00,62.00,0.00,78.00,0.00,84.00,0.00,13/200,0/0

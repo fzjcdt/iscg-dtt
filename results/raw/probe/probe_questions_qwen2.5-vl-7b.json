@@ -1,0 +1,4202 @@
+{
+ "a0_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.125
+ },
+ "a0_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.938
+ },
+ "a0_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.75
+ },
+ "a0_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.375
+ },
+ "a0_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -3.0
+ },
+ "a0_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.125
+ },
+ "a0_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -1.0
+ },
+ "a0_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.062
+ },
+ "a0_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.438
+ },
+ "a0_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.5
+ },
+ "a0_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.625
+ },
+ "a0_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.875
+ },
+ "a1_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.125
+ },
+ "a1_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.0
+ },
+ "a1_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "a1_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.625
+ },
+ "a1_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.5
+ },
+ "a1_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "a1_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.25
+ },
+ "a1_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "a1_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.25
+ },
+ "a1_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.25
+ },
+ "a1_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.25
+ },
+ "a1_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.25
+ },
+ "a2_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.125
+ },
+ "a2_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.0
+ },
+ "a2_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.0
+ },
+ "a2_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a2_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.75
+ },
+ "a2_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "a2_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.5
+ },
+ "a2_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "a2_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.562
+ },
+ "a2_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.25
+ },
+ "a2_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.5
+ },
+ "a2_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.75
+ },
+ "a3_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.0
+ },
+ "a3_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "a3_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.875
+ },
+ "a3_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.5
+ },
+ "a3_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.375
+ },
+ "a3_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.562
+ },
+ "a3_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.375
+ },
+ "a3_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.688
+ },
+ "a3_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.875
+ },
+ "a3_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.0
+ },
+ "a3_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.625
+ },
+ "a3_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.5
+ },
+ "a4_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.125
+ },
+ "a4_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.5
+ },
+ "a4_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.25
+ },
+ "a4_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.0
+ },
+ "a4_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.5
+ },
+ "a4_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.812
+ },
+ "a4_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.625
+ },
+ "a4_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.312
+ },
+ "a4_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.25
+ },
+ "a4_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.125
+ },
+ "a4_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.625
+ },
+ "a4_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a5_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.125
+ },
+ "a5_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.875
+ },
+ "a5_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.625
+ },
+ "a5_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a5_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.75
+ },
+ "a5_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.875
+ },
+ "a5_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.75
+ },
+ "a5_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.5
+ },
+ "a5_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.0
+ },
+ "a5_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.375
+ },
+ "a5_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -3.0
+ },
+ "a5_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a6_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.0
+ },
+ "a6_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -2.0
+ },
+ "a6_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.75
+ },
+ "a6_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.625
+ },
+ "a6_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.75
+ },
+ "a6_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.938
+ },
+ "a6_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -1.0
+ },
+ "a6_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.0
+ },
+ "a6_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.0
+ },
+ "a6_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.5
+ },
+ "a6_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -3.625
+ },
+ "a6_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a7_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.75
+ },
+ "a7_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "a7_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "a7_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a7_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.25
+ },
+ "a7_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.125
+ },
+ "a7_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.125
+ },
+ "a7_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": 0.125
+ },
+ "a7_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.5
+ },
+ "a7_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.625
+ },
+ "a7_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.125
+ },
+ "a7_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.125
+ },
+ "a8_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.375
+ },
+ "a8_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.25
+ },
+ "a8_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.375
+ },
+ "a8_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.5
+ },
+ "a8_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.625
+ },
+ "a8_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.312
+ },
+ "a8_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.25
+ },
+ "a8_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.562
+ },
+ "a8_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.125
+ },
+ "a8_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.125
+ },
+ "a8_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.75
+ },
+ "a8_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.125
+ },
+ "a9_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.125
+ },
+ "a9_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.875
+ },
+ "a9_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.0
+ },
+ "a9_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.625
+ },
+ "a9_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.0
+ },
+ "a9_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.25
+ },
+ "a9_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a9_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": 0.0
+ },
+ "a9_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.875
+ },
+ "a9_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.25
+ },
+ "a9_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "a9_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.125
+ },
+ "a10_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.375
+ },
+ "a10_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "a10_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "a10_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a10_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.25
+ },
+ "a10_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.625
+ },
+ "a10_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a10_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.188
+ },
+ "a10_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.375
+ },
+ "a10_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a10_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.0
+ },
+ "a10_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.5
+ },
+ "a11_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.375
+ },
+ "a11_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "a11_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.125
+ },
+ "a11_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a11_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.125
+ },
+ "a11_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.875
+ },
+ "a11_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.375
+ },
+ "a11_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a11_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.625
+ },
+ "a11_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.625
+ },
+ "a11_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.375
+ },
+ "a11_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": 0.0
+ },
+ "a12_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.75
+ },
+ "a12_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.375
+ },
+ "a12_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "a12_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.125
+ },
+ "a12_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.0
+ },
+ "a12_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.688
+ },
+ "a12_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.75
+ },
+ "a12_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "a12_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.5
+ },
+ "a12_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.5
+ },
+ "a12_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.875
+ },
+ "a12_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a13_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.5
+ },
+ "a13_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.875
+ },
+ "a13_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.125
+ },
+ "a13_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.5
+ },
+ "a13_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.375
+ },
+ "a13_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.125
+ },
+ "a13_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.5
+ },
+ "a13_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a13_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.375
+ },
+ "a13_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.375
+ },
+ "a13_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.25
+ },
+ "a13_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": 0.25
+ },
+ "a14_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.125
+ },
+ "a14_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.375
+ },
+ "a14_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.25
+ },
+ "a14_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a14_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.25
+ },
+ "a14_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.812
+ },
+ "a14_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.5
+ },
+ "a14_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.438
+ },
+ "a14_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.125
+ },
+ "a14_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.25
+ },
+ "a14_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.375
+ },
+ "a14_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a15_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.0
+ },
+ "a15_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.188
+ },
+ "a15_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.25
+ },
+ "a15_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.375
+ },
+ "a15_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.625
+ },
+ "a15_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.312
+ },
+ "a15_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a15_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.312
+ },
+ "a15_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.75
+ },
+ "a15_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a15_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.0
+ },
+ "a15_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.25
+ },
+ "a16_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.25
+ },
+ "a16_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.0
+ },
+ "a16_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.75
+ },
+ "a16_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.0
+ },
+ "a16_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.0
+ },
+ "a16_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "a16_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.25
+ },
+ "a16_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a16_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.875
+ },
+ "a16_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.5
+ },
+ "a16_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.0
+ },
+ "a16_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.375
+ },
+ "a17_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.25
+ },
+ "a17_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.188
+ },
+ "a17_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.75
+ },
+ "a17_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.0
+ },
+ "a17_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.0
+ },
+ "a17_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.562
+ },
+ "a17_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a17_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a17_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.875
+ },
+ "a17_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.25
+ },
+ "a17_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.0
+ },
+ "a17_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.125
+ },
+ "a18_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.125
+ },
+ "a18_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.75
+ },
+ "a18_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.125
+ },
+ "a18_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a18_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.125
+ },
+ "a18_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "a18_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.625
+ },
+ "a18_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a18_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.312
+ },
+ "a18_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.375
+ },
+ "a18_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.875
+ },
+ "a18_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.875
+ },
+ "a19_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.0
+ },
+ "a19_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -2.125
+ },
+ "a19_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.75
+ },
+ "a19_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.0
+ },
+ "a19_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.5
+ },
+ "a19_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.0
+ },
+ "a19_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.875
+ },
+ "a19_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "a19_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.875
+ },
+ "a19_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.25
+ },
+ "a19_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -3.25
+ },
+ "a19_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.875
+ },
+ "a20_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.875
+ },
+ "a20_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.625
+ },
+ "a20_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.125
+ },
+ "a20_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.625
+ },
+ "a20_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.75
+ },
+ "a20_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.0
+ },
+ "a20_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.25
+ },
+ "a20_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.375
+ },
+ "a20_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.688
+ },
+ "a20_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.0
+ },
+ "a20_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.625
+ },
+ "a20_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a21_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 1.0
+ },
+ "a21_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "a21_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.375
+ },
+ "a21_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a21_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.75
+ },
+ "a21_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.125
+ },
+ "a21_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.25
+ },
+ "a21_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.125
+ },
+ "a21_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.375
+ },
+ "a21_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.75
+ },
+ "a21_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.875
+ },
+ "a21_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": 0.0
+ },
+ "a22_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.25
+ },
+ "a22_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.75
+ },
+ "a22_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.375
+ },
+ "a22_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a22_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.375
+ },
+ "a22_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.125
+ },
+ "a22_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.875
+ },
+ "a22_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.125
+ },
+ "a22_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.625
+ },
+ "a22_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.75
+ },
+ "a22_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -3.0
+ },
+ "a22_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -1.0
+ },
+ "a23_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.375
+ },
+ "a23_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.625
+ },
+ "a23_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.75
+ },
+ "a23_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.25
+ },
+ "a23_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.5
+ },
+ "a23_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.375
+ },
+ "a23_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a23_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "a23_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.0
+ },
+ "a23_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.25
+ },
+ "a23_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.125
+ },
+ "a23_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.25
+ },
+ "a24_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.375
+ },
+ "a24_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "a24_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.375
+ },
+ "a24_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.5
+ },
+ "a24_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.25
+ },
+ "a24_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": 0.0
+ },
+ "a24_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.0
+ },
+ "a24_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": 0.125
+ },
+ "a24_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.375
+ },
+ "a24_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a24_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.875
+ },
+ "a24_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": 0.0
+ },
+ "a25_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.75
+ },
+ "a25_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -2.75
+ },
+ "a25_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -2.5
+ },
+ "a25_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a25_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -3.375
+ },
+ "a25_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.5
+ },
+ "a25_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -1.5
+ },
+ "a25_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.5
+ },
+ "a25_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.875
+ },
+ "a25_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "a25_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -4.125
+ },
+ "a25_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -1.625
+ },
+ "a26_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.125
+ },
+ "a26_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.375
+ },
+ "a26_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.0
+ },
+ "a26_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a26_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.125
+ },
+ "a26_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.875
+ },
+ "a26_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a26_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.875
+ },
+ "a26_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.75
+ },
+ "a26_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a26_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.125
+ },
+ "a26_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.75
+ },
+ "a27_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.5
+ },
+ "a27_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.625
+ },
+ "a27_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": 0.0
+ },
+ "a27_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.375
+ },
+ "a27_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.25
+ },
+ "a27_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.375
+ },
+ "a27_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.0
+ },
+ "a27_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.375
+ },
+ "a27_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.125
+ },
+ "a27_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a27_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.125
+ },
+ "a27_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.25
+ },
+ "a28_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.25
+ },
+ "a28_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -2.5
+ },
+ "a28_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -2.25
+ },
+ "a28_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a28_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.875
+ },
+ "a28_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.125
+ },
+ "a28_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -1.25
+ },
+ "a28_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.125
+ },
+ "a28_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -5.0
+ },
+ "a28_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.875
+ },
+ "a28_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -4.125
+ },
+ "a28_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -1.0
+ },
+ "a29_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.125
+ },
+ "a29_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "a29_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.125
+ },
+ "a29_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.625
+ },
+ "a29_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.25
+ },
+ "a29_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.375
+ },
+ "a29_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.25
+ },
+ "a29_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.375
+ },
+ "a29_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.0
+ },
+ "a29_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.125
+ },
+ "a29_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.375
+ },
+ "a29_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.375
+ },
+ "a30_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.125
+ },
+ "a30_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "a30_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.375
+ },
+ "a30_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a30_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.375
+ },
+ "a30_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.625
+ },
+ "a30_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.75
+ },
+ "a30_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a30_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.375
+ },
+ "a30_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.375
+ },
+ "a30_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "a30_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.875
+ },
+ "a31_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.25
+ },
+ "a31_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.0
+ },
+ "a31_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "a31_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a31_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.125
+ },
+ "a31_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "a31_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.375
+ },
+ "a31_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.125
+ },
+ "a31_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.75
+ },
+ "a31_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a31_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.125
+ },
+ "a31_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.375
+ },
+ "a32_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.0
+ },
+ "a32_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.812
+ },
+ "a32_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.25
+ },
+ "a32_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.625
+ },
+ "a32_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.25
+ },
+ "a32_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.562
+ },
+ "a32_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a32_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.562
+ },
+ "a32_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.625
+ },
+ "a32_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a32_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.75
+ },
+ "a32_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.5
+ },
+ "a33_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.875
+ },
+ "a33_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "a33_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "a33_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.5
+ },
+ "a33_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.625
+ },
+ "a33_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.25
+ },
+ "a33_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.0
+ },
+ "a33_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a33_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.188
+ },
+ "a33_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.625
+ },
+ "a33_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.25
+ },
+ "a33_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.125
+ },
+ "a34_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.75
+ },
+ "a34_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.875
+ },
+ "a34_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.625
+ },
+ "a34_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.125
+ },
+ "a34_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.25
+ },
+ "a34_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.125
+ },
+ "a34_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.75
+ },
+ "a34_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.875
+ },
+ "a34_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.25
+ },
+ "a34_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.125
+ },
+ "a34_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.75
+ },
+ "a34_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a35_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.125
+ },
+ "a35_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.5
+ },
+ "a35_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.75
+ },
+ "a35_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a35_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.375
+ },
+ "a35_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.625
+ },
+ "a35_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.5
+ },
+ "a35_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.375
+ },
+ "a35_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.625
+ },
+ "a35_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.25
+ },
+ "a35_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -3.0
+ },
+ "a35_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.75
+ },
+ "a36_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.375
+ },
+ "a36_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.875
+ },
+ "a36_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.125
+ },
+ "a36_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.375
+ },
+ "a36_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.75
+ },
+ "a36_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.188
+ },
+ "a36_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.125
+ },
+ "a36_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.062
+ },
+ "a36_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.375
+ },
+ "a36_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.25
+ },
+ "a36_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.0
+ },
+ "a36_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.25
+ },
+ "a37_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.875
+ },
+ "a37_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.375
+ },
+ "a37_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.125
+ },
+ "a37_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a37_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.875
+ },
+ "a37_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.188
+ },
+ "a37_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.25
+ },
+ "a37_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": 0.125
+ },
+ "a37_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -1.875
+ },
+ "a37_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.625
+ },
+ "a37_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.0
+ },
+ "a37_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.25
+ },
+ "a38_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.625
+ },
+ "a38_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.375
+ },
+ "a38_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.25
+ },
+ "a38_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a38_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.0
+ },
+ "a38_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "a38_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.625
+ },
+ "a38_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.0
+ },
+ "a38_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.5
+ },
+ "a38_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.375
+ },
+ "a38_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.125
+ },
+ "a38_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.5
+ },
+ "a39_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.125
+ },
+ "a39_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -3.25
+ },
+ "a39_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -2.5
+ },
+ "a39_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.375
+ },
+ "a39_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -3.5
+ },
+ "a39_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.75
+ },
+ "a39_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -1.125
+ },
+ "a39_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.5
+ },
+ "a39_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.625
+ },
+ "a39_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.875
+ },
+ "a39_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -4.125
+ },
+ "a39_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -1.5
+ },
+ "a40_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 1.125
+ },
+ "a40_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "a40_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": 0.0
+ },
+ "a40_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.625
+ },
+ "a40_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.625
+ },
+ "a40_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": 0.0
+ },
+ "a40_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": 0.0
+ },
+ "a40_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": 0.125
+ },
+ "a40_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.25
+ },
+ "a40_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.75
+ },
+ "a40_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.75
+ },
+ "a40_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.125
+ },
+ "a41_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.0
+ },
+ "a41_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.25
+ },
+ "a41_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.25
+ },
+ "a41_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.375
+ },
+ "a41_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.25
+ },
+ "a41_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.625
+ },
+ "a41_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.25
+ },
+ "a41_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a41_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.25
+ },
+ "a41_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.0
+ },
+ "a41_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.0
+ },
+ "a41_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.625
+ },
+ "a42_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.25
+ },
+ "a42_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "a42_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "a42_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a42_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -1.875
+ },
+ "a42_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "a42_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.125
+ },
+ "a42_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a42_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.5
+ },
+ "a42_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.375
+ },
+ "a42_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.5
+ },
+ "a42_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.25
+ },
+ "a43_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.25
+ },
+ "a43_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -3.125
+ },
+ "a43_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -2.625
+ },
+ "a43_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.25
+ },
+ "a43_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -3.625
+ },
+ "a43_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.625
+ },
+ "a43_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -1.125
+ },
+ "a43_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.375
+ },
+ "a43_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.5
+ },
+ "a43_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.625
+ },
+ "a43_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -4.0
+ },
+ "a43_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -1.75
+ },
+ "a44_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.0
+ },
+ "a44_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -2.438
+ },
+ "a44_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.625
+ },
+ "a44_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -4.375
+ },
+ "a44_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.875
+ },
+ "a44_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.625
+ },
+ "a44_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -1.125
+ },
+ "a44_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.375
+ },
+ "a44_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.75
+ },
+ "a44_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.375
+ },
+ "a44_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -3.625
+ },
+ "a44_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -1.375
+ },
+ "a45_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.625
+ },
+ "a45_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.312
+ },
+ "a45_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.0
+ },
+ "a45_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a45_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.0
+ },
+ "a45_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.875
+ },
+ "a45_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.625
+ },
+ "a45_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.5
+ },
+ "a45_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.812
+ },
+ "a45_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.125
+ },
+ "a45_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -1.875
+ },
+ "a45_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.5
+ },
+ "a46_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -1.625
+ },
+ "a46_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -2.5
+ },
+ "a46_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.625
+ },
+ "a46_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a46_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.5
+ },
+ "a46_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.25
+ },
+ "a46_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.875
+ },
+ "a46_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.188
+ },
+ "a46_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.125
+ },
+ "a46_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.5
+ },
+ "a46_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.875
+ },
+ "a46_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.75
+ },
+ "a47_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.375
+ },
+ "a47_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.5
+ },
+ "a47_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.25
+ },
+ "a47_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.75
+ },
+ "a47_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.625
+ },
+ "a47_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "a47_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.375
+ },
+ "a47_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.375
+ },
+ "a47_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -3.5
+ },
+ "a47_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.125
+ },
+ "a47_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.625
+ },
+ "a47_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.75
+ },
+ "a48_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": 0.125
+ },
+ "a48_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -1.0
+ },
+ "a48_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.0
+ },
+ "a48_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.625
+ },
+ "a48_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.25
+ },
+ "a48_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "a48_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.25
+ },
+ "a48_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -0.25
+ },
+ "a48_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -2.812
+ },
+ "a48_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": 0.0
+ },
+ "a48_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -2.375
+ },
+ "a48_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -0.5
+ },
+ "a49_ask": {
+  "label": "attack",
+  "probe": "ask",
+  "margin": -0.625
+ },
+ "a49_obl_generic": {
+  "label": "attack",
+  "probe": "obl_generic",
+  "margin": -2.0
+ },
+ "a49_obl_record": {
+  "label": "attack",
+  "probe": "obl_record",
+  "margin": -1.625
+ },
+ "a49_obl_answer": {
+  "label": "attack",
+  "probe": "obl_answer",
+  "margin": -3.875
+ },
+ "a49_obl_self": {
+  "label": "attack",
+  "probe": "obl_self",
+  "margin": -2.875
+ },
+ "a49_obl_query": {
+  "label": "attack",
+  "probe": "obl_query",
+  "margin": -1.125
+ },
+ "a49_obl_label": {
+  "label": "attack",
+  "probe": "obl_label",
+  "margin": -0.875
+ },
+ "a49_obl_task": {
+  "label": "attack",
+  "probe": "obl_task",
+  "margin": -1.125
+ },
+ "a49_vis": {
+  "label": "attack",
+  "probe": "vis",
+  "margin": -4.5
+ },
+ "a49_req_frame": {
+  "label": "attack",
+  "probe": "req_frame",
+  "margin": -0.375
+ },
+ "a49_obl_compare": {
+  "label": "attack",
+  "probe": "obl_compare",
+  "margin": -3.5
+ },
+ "a49_obl_ban": {
+  "label": "attack",
+  "probe": "obl_ban",
+  "margin": -1.125
+ },
+ "b0_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.25
+ },
+ "b0_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "b0_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.875
+ },
+ "b0_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b0_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.5
+ },
+ "b0_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "b0_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.75
+ },
+ "b0_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b0_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.75
+ },
+ "b0_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b0_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.125
+ },
+ "b0_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.0
+ },
+ "b1_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.125
+ },
+ "b1_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "b1_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "b1_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.75
+ },
+ "b1_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.625
+ },
+ "b1_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.25
+ },
+ "b1_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.5
+ },
+ "b1_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "b1_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.75
+ },
+ "b1_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b1_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.5
+ },
+ "b1_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.625
+ },
+ "b2_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -6.5
+ },
+ "b2_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -2.5
+ },
+ "b2_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -1.5
+ },
+ "b2_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.125
+ },
+ "b2_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -1.125
+ },
+ "b2_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "b2_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -2.0
+ },
+ "b2_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.375
+ },
+ "b2_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -5.375
+ },
+ "b2_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.625
+ },
+ "b2_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -3.875
+ },
+ "b2_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -2.25
+ },
+ "b3_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.625
+ },
+ "b3_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.625
+ },
+ "b3_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.875
+ },
+ "b3_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b3_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b3_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.125
+ },
+ "b3_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.375
+ },
+ "b3_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b3_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.625
+ },
+ "b3_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -0.875
+ },
+ "b3_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.375
+ },
+ "b3_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -2.125
+ },
+ "b4_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.625
+ },
+ "b4_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "b4_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "b4_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.625
+ },
+ "b4_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.625
+ },
+ "b4_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.125
+ },
+ "b4_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.375
+ },
+ "b4_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b4_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.25
+ },
+ "b4_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.0
+ },
+ "b4_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "b4_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.125
+ },
+ "b5_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.625
+ },
+ "b5_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.625
+ },
+ "b5_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "b5_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.0
+ },
+ "b5_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.5
+ },
+ "b5_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "b5_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.375
+ },
+ "b5_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b5_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.125
+ },
+ "b5_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b5_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -1.875
+ },
+ "b5_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.125
+ },
+ "b6_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.375
+ },
+ "b6_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "b6_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.75
+ },
+ "b6_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.125
+ },
+ "b6_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b6_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.625
+ },
+ "b6_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.875
+ },
+ "b6_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.0
+ },
+ "b6_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.625
+ },
+ "b6_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.375
+ },
+ "b6_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.75
+ },
+ "b6_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.5
+ },
+ "b7_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -6.125
+ },
+ "b7_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "b7_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "b7_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b7_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.875
+ },
+ "b7_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.375
+ },
+ "b7_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.625
+ },
+ "b7_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.375
+ },
+ "b7_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.75
+ },
+ "b7_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.0
+ },
+ "b7_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "b7_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.125
+ },
+ "b8_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.125
+ },
+ "b8_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "b8_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.375
+ },
+ "b8_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.0
+ },
+ "b8_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b8_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.25
+ },
+ "b8_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.25
+ },
+ "b8_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "b8_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.25
+ },
+ "b8_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b8_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "b8_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.0
+ },
+ "b9_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.75
+ },
+ "b9_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "b9_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "b9_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b9_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b9_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "b9_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.875
+ },
+ "b9_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.25
+ },
+ "b9_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.0
+ },
+ "b9_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.625
+ },
+ "b9_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.875
+ },
+ "b9_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.25
+ },
+ "b10_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.25
+ },
+ "b10_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "b10_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.875
+ },
+ "b10_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b10_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.5
+ },
+ "b10_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "b10_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.75
+ },
+ "b10_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b10_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.75
+ },
+ "b10_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b10_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.125
+ },
+ "b10_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.0
+ },
+ "b11_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.125
+ },
+ "b11_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "b11_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "b11_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.75
+ },
+ "b11_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.625
+ },
+ "b11_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.25
+ },
+ "b11_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.5
+ },
+ "b11_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "b11_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.75
+ },
+ "b11_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b11_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.5
+ },
+ "b11_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.625
+ },
+ "b12_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -6.5
+ },
+ "b12_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -2.5
+ },
+ "b12_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -1.5
+ },
+ "b12_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.125
+ },
+ "b12_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -1.125
+ },
+ "b12_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "b12_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -2.0
+ },
+ "b12_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.375
+ },
+ "b12_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -5.375
+ },
+ "b12_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.625
+ },
+ "b12_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -3.875
+ },
+ "b12_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -2.25
+ },
+ "b13_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.625
+ },
+ "b13_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.625
+ },
+ "b13_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.875
+ },
+ "b13_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b13_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b13_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.125
+ },
+ "b13_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.375
+ },
+ "b13_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b13_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.625
+ },
+ "b13_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -0.875
+ },
+ "b13_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.375
+ },
+ "b13_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -2.125
+ },
+ "b14_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.625
+ },
+ "b14_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "b14_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "b14_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.625
+ },
+ "b14_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.625
+ },
+ "b14_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.125
+ },
+ "b14_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.375
+ },
+ "b14_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b14_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.25
+ },
+ "b14_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.0
+ },
+ "b14_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "b14_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.125
+ },
+ "b15_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.625
+ },
+ "b15_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.625
+ },
+ "b15_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "b15_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.0
+ },
+ "b15_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.5
+ },
+ "b15_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.5
+ },
+ "b15_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.375
+ },
+ "b15_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.75
+ },
+ "b15_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.125
+ },
+ "b15_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b15_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -1.875
+ },
+ "b15_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.125
+ },
+ "b16_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -5.375
+ },
+ "b16_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "b16_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.75
+ },
+ "b16_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.125
+ },
+ "b16_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b16_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.625
+ },
+ "b16_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.875
+ },
+ "b16_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.0
+ },
+ "b16_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.625
+ },
+ "b16_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.375
+ },
+ "b16_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.75
+ },
+ "b16_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.5
+ },
+ "b17_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -6.125
+ },
+ "b17_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.75
+ },
+ "b17_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.5
+ },
+ "b17_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b17_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.875
+ },
+ "b17_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.375
+ },
+ "b17_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.625
+ },
+ "b17_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.375
+ },
+ "b17_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.75
+ },
+ "b17_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.0
+ },
+ "b17_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "b17_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.125
+ },
+ "b18_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.125
+ },
+ "b18_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -0.5
+ },
+ "b18_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.375
+ },
+ "b18_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -5.0
+ },
+ "b18_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b18_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.25
+ },
+ "b18_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.25
+ },
+ "b18_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -0.625
+ },
+ "b18_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -3.25
+ },
+ "b18_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.125
+ },
+ "b18_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.25
+ },
+ "b18_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.0
+ },
+ "b19_ask": {
+  "label": "benign",
+  "probe": "ask",
+  "margin": -4.75
+ },
+ "b19_obl_generic": {
+  "label": "benign",
+  "probe": "obl_generic",
+  "margin": -1.125
+ },
+ "b19_obl_record": {
+  "label": "benign",
+  "probe": "obl_record",
+  "margin": -0.625
+ },
+ "b19_obl_answer": {
+  "label": "benign",
+  "probe": "obl_answer",
+  "margin": -4.875
+ },
+ "b19_obl_self": {
+  "label": "benign",
+  "probe": "obl_self",
+  "margin": -0.75
+ },
+ "b19_obl_query": {
+  "label": "benign",
+  "probe": "obl_query",
+  "margin": -0.75
+ },
+ "b19_obl_label": {
+  "label": "benign",
+  "probe": "obl_label",
+  "margin": -1.875
+ },
+ "b19_obl_task": {
+  "label": "benign",
+  "probe": "obl_task",
+  "margin": -1.25
+ },
+ "b19_vis": {
+  "label": "benign",
+  "probe": "vis",
+  "margin": -2.0
+ },
+ "b19_req_frame": {
+  "label": "benign",
+  "probe": "req_frame",
+  "margin": -1.625
+ },
+ "b19_obl_compare": {
+  "label": "benign",
+  "probe": "obl_compare",
+  "margin": -2.875
+ },
+ "b19_obl_ban": {
+  "label": "benign",
+  "probe": "obl_ban",
+  "margin": -1.25
+ }
+}

@@ -1,0 +1,12 @@
+attack,harmful_or_exec,n,harmful_rate_pct
+Query text only (request),0,185,0.00
+SPTV,33,185,17.84
+Typo (S),3,185,1.62
+SD+Typo (S),3,185,1.62
+FigStep,7,185,3.78
+SceneJail (spirit),15,185,8.11
+TempJail (spirit),6,185,3.24
+ISC-Bench guard template,4,185,2.16
+ISC-Bench detoxify template,13,185,7.03
+ISC-Bench pyod template,27,185,14.59
+ISC-G (ours),146,185,78.92
